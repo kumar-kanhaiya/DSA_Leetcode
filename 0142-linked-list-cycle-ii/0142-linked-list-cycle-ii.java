@@ -11,52 +11,27 @@
  */
 public class Solution {
     public ListNode detectCycle(ListNode head) {
-    int length =0;
         ListNode fast = head;
         ListNode slow = head;
+
+        // check cycle is present or not 
         while(fast != null && fast.next != null){
             fast = fast.next.next;
             slow = slow.next;
             if(fast == slow){
-                length = lengthOfCycle(slow);
                 break;
             }
         }
-        if(length == 0){
+        // check is fast null or not 
+        if(fast == null || fast.next == null){
             return null;
         }
-        ListNode f = head;
-        ListNode s = head;
-        while(length > 0){
-            s = s.next;
-            length--;
-        }
-
-        while(f!= s){
-            f = f.next ;
-            s = s.next;
-        }
-        return s;
-        
-    }
-    public static int lengthOfCycle(ListNode head){
-        ListNode fast = head;
-        ListNode slow = head;
-        while(fast != null && fast.next != null){
-            fast = fast.next.next;
+        slow = head;
+        while(slow != fast){
+            fast = fast.next ;
             slow = slow.next;
-            if(fast == slow){
-                // calculate the length 
-                ListNode temp = slow;
-                int length =0;
-                do{
-                    temp = temp.next;
-                    length++;
-                }while(temp != slow);
-                return length;
-            }
-
         }
-        return 0;
+        return slow;
+        
     }
 }
