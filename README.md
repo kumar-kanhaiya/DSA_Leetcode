@@ -136,6 +136,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0189-rotate-array](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0832-flipping-an-image](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0832-flipping-an-image) |
@@ -149,6 +150,7 @@
 | [0048-rotate-image](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0268-missing-number) |
 | [0836-rectangle-overlap](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0836-rectangle-overlap) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -188,6 +190,7 @@
 | [0141-linked-list-cycle](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0169-majority-element) |
+| [0202-happy-number](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0219-contains-duplicate-ii) |
@@ -342,6 +345,7 @@
 | ------- |
 | [0141-linked-list-cycle](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0287-find-the-duplicate-number) |
 ## Recursion
 |  |
