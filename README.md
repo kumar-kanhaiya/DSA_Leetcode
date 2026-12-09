@@ -134,6 +134,7 @@
 | [0088-merge-sorted-array](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0148-sort-list) |
 | [0151-reverse-words-in-a-string](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0189-rotate-array](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0202-happy-number) |
@@ -216,6 +217,7 @@
 | [0056-merge-intervals](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0088-merge-sorted-array) |
+| [0148-sort-list](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0242-valid-anagram) |
@@ -237,6 +239,7 @@
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0053-maximum-subarray](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0053-maximum-subarray) |
+| [0148-sort-list](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0169-majority-element) |
 ## Counting
 |  |
@@ -405,5 +408,10 @@
 | [0083-remove-duplicates-from-sorted-list](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0148-sort-list) |
 | [0876-middle-of-the-linked-list](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0876-middle-of-the-linked-list) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/kumar-kanhaiya/DSA_Leetcode/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
